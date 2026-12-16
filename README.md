@@ -321,6 +321,6 @@ https://distributed-rate-limiter-fz64.onrender.com/docs
 
 **Aryan Jateen**
 
-GitHub: https://github.com/jatin13aryan
+GitHub: https://github.com/codewithsaatvik
 
-LinkedIn: https://www.linkedin.com/in/aryan-jateen-66a8721b3
+LinkedIn: https://www.linkedin.com/in/satvik-singh-490852281/
